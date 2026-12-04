@@ -127,3 +127,6 @@ Ce projet est sous licence MIT. Consulte le fichier `License` pour plus d’info
 *RestoResa est un projet fictif à but pédagogique, développé dans le cadre de formations au développement web. Il a pour objectif principal de permettre aux apprenants de pratiquer la collaboration avec Git et GitHub.*
 
 ```
+## Contributors
+
+Thomas F.
